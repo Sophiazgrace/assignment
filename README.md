@@ -44,5 +44,5 @@ The scripts expose seeds, clip length, model IDs, optimizer settings, and batch 
 
 ## AI assistance disclosure
 
-Add a public share link to the AI assistance session or an exported session transcript here, as required by the assessment.
+AI assistance session: [Claude conversation](https://claude.ai/share/dfbb48f0-4e1d-4f0a-adf4-888eef7b462e).
 
